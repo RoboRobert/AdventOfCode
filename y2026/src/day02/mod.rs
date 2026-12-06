@@ -1,6 +1,13 @@
-use std::collections::HashMap;
-
 pub fn puzzle1(input: &str) -> i64 {
+    let mut distance: i64 = 0;
+    let char_vec: Vec<char> = input.chars().collect();
+
+    let mut current_char = 'r';
+
+    for char in char_vec {
+        
+    }
+
     0
 }
 
